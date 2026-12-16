@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solicitud de cursos - INFOTEP</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 640px;
+            margin: auto;
+            padding: 12px;
+            font-size: 14px;
+            line-height: 1.35;
+        }
+
+        h1 {
+            margin: 0 0 4px;
+            font-size: 24px;
+        }
+
+        h2 {
+            margin: 0 0 4px;
+            font-size: 19px;
+        }
+
+        body > p {
+            margin: 0 0 10px;
+        }
+
+        fieldset {
+            margin: 0 0 10px;
+            padding: 7px 10px 9px;
+            border: 2px solid #777;
+            border-radius: 4px;
+        }
+
+        legend {
+            padding: 0 4px;
+            font-weight: bold;
+        }
+
+        label {
+            display: inline-block;
+            margin-bottom: 2px;
+        }
+
+        fieldset p {
+            margin: 4px 0;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="tel"],
+        select {
+            margin-bottom: 7px;
+            padding: 3px 5px;
+            font: inherit;
+        }
+
+        input[type="radio"],
+        input[type="checkbox"] {
+            margin: 0 2px 0 0;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>INFOTEP</h1>
+    <h2>Solicitud de Cursos</h2>
+    <p>Formulario de solicitud de capacitación</p>
+
+    <form action="procesar_formulario.php" method="post">
+        <fieldset>
+            <legend>Datos personales</legend>
+
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" name="nombre" required><br>
+
+            <label for="apellido">Apellido:</label>
+            <input type="text" id="apellido" name="apellido" required><br>
+
+            <label for="cedula">Cédula:</label>
+            <input type="text" id="cedula" name="cedula" required><br>
+
+            <p>Sexo:</p>
+            <input type="radio" id="masculino" name="sexo" value="masculino" required>
+            <label for="masculino">Masculino</label>
+
+            <input type="radio" id="femenino" name="sexo" value="femenino">
+            <label for="femenino">Femenino</label>
+
+            <input type="radio" id="otro" name="sexo" value="otro">
+            <label for="otro">Otro</label><br>
+
+            <label for="estado_civil">Estado civil:</label>
+            <select id="estado_civil" name="estado_civil" required>
+                <option value="">Seleccionar</option>
+                <option value="soltero">Soltero</option>
+                <option value="casado">Casado</option>
+                <option value="divorciado">Divorciado</option>
+                <option value="viudo">Viudo</option>
+            </select><br>
+
+            <label>Fecha de nacimiento:</label>
+            <select name="dia" required>
+                <option value="">Día</option>
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+                <option value="6">6</option>
+                <option value="7">7</option>
+                <option value="8">8</option>
+                <option value="9">9</option>
+                <option value="10">10</option>
+                <option value="11">11</option>
+                <option value="12">12</option>
+                <option value="13">13</option>
+                <option value="14">14</option>
+                <option value="15">15</option>
+                <option value="16">16</option>
+                <option value="17">17</option>
+                <option value="18">18</option>
+                <option value="19">19</option>
+                <option value="20">20</option>
+                <option value="21">21</option>
+                <option value="22">22</option>
+                <option value="23">23</option>
+                <option value="24">24</option>
+                <option value="25">25</option>
+                <option value="26">26</option>
+                <option value="27">27</option>
+                <option value="28">28</option>
+                <option value="29">29</option>
+                <option value="30">30</option>
+                <option value="31">31</option>
+            </select>
+
+            <select name="mes" required>
+                <option value="">Mes</option>
+                <option value="1">Enero</option>
+                <option value="2">Febrero</option>
+                <option value="3">Marzo</option>
+                <option value="4">Abril</option>
+                <option value="5">Mayo</option>
+                <option value="6">Junio</option>
+                <option value="7">Julio</option>
+                <option value="8">Agosto</option>
+                <option value="9">Septiembre</option>
+                <option value="10">Octubre</option>
+                <option value="11">Noviembre</option>
+                <option value="12">Diciembre</option>
+            </select>
+
+            <select name="anio" required>
+                <option value="">Año</option>
+                <option value="2026">2026</option>
+                <option value="2025">2025</option>
+                <option value="2024">2024</option>
+                <option value="2023">2023</option>
+                <option value="2022">2022</option>
+                <option value="2021">2021</option>
+                <option value="2020">2020</option>
+                <option value="2019">2019</option>
+                <option value="2018">2018</option>
+                <option value="2017">2017</option>
+                <option value="2016">2016</option>
+                <option value="2015">2015</option>
+                <option value="2014">2014</option>
+                <option value="2013">2013</option>
+                <option value="2012">2012</option>
+                <option value="2011">2011</option>
+                <option value="2010">2010</option>
+                <option value="2009">2009</option>
+                <option value="2008">2008</option>
+                <option value="2007">2007</option>
+                <option value="2006">2006</option>
+                <option value="2005">2005</option>
+                <option value="2004">2004</option>
+                <option value="2003">2003</option>
+                <option value="2002">2002</option>
+                <option value="2001">2001</option>
+                <option value="2000">2000</option>
+                <option value="1999">1999</option>
+                <option value="1998">1998</option>
+                <option value="1997">1997</option>
+                <option value="1996">1996</option>
+                <option value="1995">1995</option>
+                <option value="1994">1994</option>
+                <option value="1993">1993</option>
+                <option value="1992">1992</option>
+                <option value="1991">1991</option>
+                <option value="1990">1990</option>
+                <option value="1989">1989</option>
+                <option value="1988">1988</option>
+                <option value="1987">1987</option>
+                <option value="1986">1986</option>
+                <option value="1985">1985</option>
+                <option value="1984">1984</option>
+                <option value="1983">1983</option>
+                <option value="1982">1982</option>
+                <option value="1981">1981</option>
+                <option value="1980">1980</option>
+                <option value="1979">1979</option>
+                <option value="1978">1978</option>
+                <option value="1977">1977</option>
+                <option value="1976">1976</option>
+                <option value="1975">1975</option>
+                <option value="1974">1974</option>
+                <option value="1973">1973</option>
+                <option value="1972">1972</option>
+                <option value="1971">1971</option>
+                <option value="1970">1970</option>
+                <option value="1969">1969</option>
+                <option value="1968">1968</option>
+                <option value="1967">1967</option>
+                <option value="1966">1966</option>
+                <option value="1965">1965</option>
+                <option value="1964">1964</option>
+                <option value="1963">1963</option>
+                <option value="1962">1962</option>
+                <option value="1961">1961</option>
+                <option value="1960">1960</option>
+                <option value="1959">1959</option>
+                <option value="1958">1958</option>
+                <option value="1957">1957</option>
+                <option value="1956">1956</option>0
+        </fieldset>
+
+        <fieldset>
+            <legend>Información de contacto</legend>
+
+            <label for="correo">Correo electrónico:</label>
+            <input type="email" id="correo" name="correo" required><br>
+
+            <label for="telefono">Teléfono:</label>
+            <input type="tel" id="telefono" name="telefono" required><br>
+
+            <label for="direccion">Dirección:</label>
+            <input type="text" id="direccion" name="direccion" required>
+        </fieldset>
+
+        <fieldset>
+            <legend>Horario de preferencia</legend>
+
+            <input type="checkbox" id="mañana" name="horario[]" value="mañana">
+            <label for="mañana">Mañana</label>
+
+            <input type="checkbox" id="tarde" name="horario[]" value="tarde">
+            <label for="tarde">Tarde</label>
+
+            <input type="checkbox" id="noche" name="horario[]" value="noche">
+            <label for="noche">Noche</label>
+        </fieldset>
+        <fieldset>
+            <legend>Lugar de residencia y nacimiento</legend>
+
+            <label for="municipio">Municipio:</label>
+            <select id="municipio" name="municipio" required>
+                <option value="">Seleccionar</option>
+                <option value="santiago">Santiago</option>
+                <option value="santo_domingo">Santo Domingo</option>
+                <option value="puerto_plata">Puerto Plata</option>
+                <option value="la_romana">La Romana</option>
+                <option value="higuey">Higüey</option>
+            </select><br>
+
+            <label for="lugar_de_nacimiento">Lugar de nacimiento:</label>
+            <input type="text" id="lugar_de_nacimiento" name="lugar_de_nacimiento" required>
+        </fieldset>
+        <fieldset>
+            <legend>Discapacidad</legend>
+
+            <label for="discapacidad">¿Usted tiene alguna discapacidad?</label>
+            <select id="discapacidad" name="discapacidad" required>
+                <option value="">Seleccionar</option>
+                <option value="si">Sí</option>
+                <option value="no">No</option>
+            </select><br>
+            <label for="cual">¿Cuál?</label>
+            <input type="text" id="cual" name="cual">
+        </fieldset>
+        <fieldset>
+            <legend>Datos educativos</legend>
+            <label for="esta usted estudiando?">¿Está usted estudiando?</label>
+            <select id="estudiando" name="estudiando" required>
+                <option value="">Seleccionar</option>
+                <option value="si">Sí</option>
+                <option value="no">No</option>
+            </select><br>
+
+            <label for="nivel_educativo">Nivel educativo:</label>
+            <select id="nivel_educativo" name="nivel_educativo" required>
+                <option value="">Seleccionar</option>
+                <option value="primaria">Primaria</option>
+                <option value="secundaria">Secundaria</option>
+                <option value="universidad">Universidad</option>
+            </select><br>
+            <label for="universitario_completo">¿Universitario completo?</label>
+            <select id="universitario_completo" name="universitario_completo">
+                <option value="">Seleccionar</option>
+                <option value="si">Sí</option>
+                <option value="no">No</option>
+            </select><br>
+            <label for="carrera_universitaria">Carrera universitaria:</label>
+            <input type="text" id="carrera_universitaria" name="carrera_universitaria">
+        </fieldset>
+        <fieldset>
+            <legend>Datos laborales</legend>
+
+            <label for="trabaja">¿Trabaja actualmente?</label>
+            <select id="trabaja" name="trabaja" required>
+                <option value="">Seleccionar</option>
+                <option value="si">Sí</option>
+                <option value="no">No</option>
+            </select><br>
+
+            <label for="empresa">Nombre de la empresa:</label>
+            <input type="text" id="empresa" name="empresa"><br>
+
+            <label for="cargo">Cargo:</label>
+            <input type="text" id="cargo" name="cargo"><br>
+
+            <label for="tiempo_trabajo">Tiempo trabajando:</label>
+            <input type="text" id="tiempo_trabajo" name="tiempo_trabajo">
+        </fieldset>
+    
+        <input type="reset" value="Restablecer">
+    </form>
+</body>
+</html>
